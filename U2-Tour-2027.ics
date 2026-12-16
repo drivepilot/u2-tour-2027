@@ -1,0 +1,1445 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//U2 Tour 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:U2 Tour 2027
+X-WR-CALNAME:U2 Tour 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:u2-20270223@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:U2: Mexico City\, Estadio GNP Seguros
+LOCATION:Estadio GNP Seguros\, Mexico City\, Mexico
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  1 of 60 (Night 1 of 4)\nSupport: Beck\nTicket status on U2.com: Sold out 
+ (packages only)\nTickets: https://www.ticketmaster.com.mx/u2-boletos/artis
+ t/736365\nTicket seller: Ticketmaster México (promoter OCESA)\n\nWHEELCHA
+ IR / ACCESSIBLE TICKETS\nHow: Buy online: on Ticketmaster MX pick the show
+  and seats\, then look in the ticket options for a disability ticket marke
+ d "PcD" / "Personas con Discapacidad". Limited numbers. Venue also has a z
+ one for deaf fans.\nCompanion: PcD tickets are for the disabled person and
+  their companion\; price not stated.\nContact venue/promoter directly? Onl
+ y if no PcD tickets show online\nWho: OCESA (promoter)\nEmail: None publis
+ hed\nAlso: OCESA's contact email is on the guide below but hidden by the s
+ ite\; I could not read it.\nSource: https://www.sopitas.com/noticias/guia-
+ comprar-boletos-discapacidad-persona-conciertos-festivales/amp/\nNote: Fro
+ m a Mexican news guide\, not an official OCESA page. Moderate confidence.
+URL:https://www.ticketmaster.com.mx/u2-boletos/artist/736365
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270226@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:U2: Mexico City\, Estadio GNP Seguros
+LOCATION:Estadio GNP Seguros\, Mexico City\, Mexico
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  2 of 60 (Night 2 of 4)\nSupport: Beck\nTicket status on U2.com: Sold out 
+ (packages only)\nTickets: https://www.ticketmaster.com.mx/u2-boletos/artis
+ t/736365\nTicket seller: Ticketmaster México (promoter OCESA)\n\nWHEELCHA
+ IR / ACCESSIBLE TICKETS\nHow: Buy online: on Ticketmaster MX pick the show
+  and seats\, then look in the ticket options for a disability ticket marke
+ d "PcD" / "Personas con Discapacidad". Limited numbers. Venue also has a z
+ one for deaf fans.\nCompanion: PcD tickets are for the disabled person and
+  their companion\; price not stated.\nContact venue/promoter directly? Onl
+ y if no PcD tickets show online\nWho: OCESA (promoter)\nEmail: None publis
+ hed\nAlso: OCESA's contact email is on the guide below but hidden by the s
+ ite\; I could not read it.\nSource: https://www.sopitas.com/noticias/guia-
+ comprar-boletos-discapacidad-persona-conciertos-festivales/amp/\nNote: Fro
+ m a Mexican news guide\, not an official OCESA page. Moderate confidence.
+URL:https://www.ticketmaster.com.mx/u2-boletos/artist/736365
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270228@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:U2: Mexico City\, Estadio GNP Seguros
+LOCATION:Estadio GNP Seguros\, Mexico City\, Mexico
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  3 of 60 (Night 3 of 4)\nSupport: Beck\nTicket status on U2.com: Sold out 
+ (packages only)\nTickets: https://www.ticketmaster.com.mx/u2-boletos/artis
+ t/736365\nTicket seller: Ticketmaster México (promoter OCESA)\n\nWHEELCHA
+ IR / ACCESSIBLE TICKETS\nHow: Buy online: on Ticketmaster MX pick the show
+  and seats\, then look in the ticket options for a disability ticket marke
+ d "PcD" / "Personas con Discapacidad". Limited numbers. Venue also has a z
+ one for deaf fans.\nCompanion: PcD tickets are for the disabled person and
+  their companion\; price not stated.\nContact venue/promoter directly? Onl
+ y if no PcD tickets show online\nWho: OCESA (promoter)\nEmail: None publis
+ hed\nAlso: OCESA's contact email is on the guide below but hidden by the s
+ ite\; I could not read it.\nSource: https://www.sopitas.com/noticias/guia-
+ comprar-boletos-discapacidad-persona-conciertos-festivales/amp/\nNote: Fro
+ m a Mexican news guide\, not an official OCESA page. Moderate confidence.
+URL:https://www.ticketmaster.com.mx/u2-boletos/artist/736365
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270302@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:U2: Mexico City\, Estadio GNP Seguros
+LOCATION:Estadio GNP Seguros\, Mexico City\, Mexico
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  4 of 60 (Night 4 of 4)\nSupport: Beck\nTicket status on U2.com: Tickets a
+ nd packages\nTickets: https://www.ticketmaster.com.mx/u2-boletos/artist/73
+ 6365\nTicket seller: Ticketmaster México (promoter OCESA)\n\nWHEELCHAIR /
+  ACCESSIBLE TICKETS\nHow: Buy online: on Ticketmaster MX pick the show and
+  seats\, then look in the ticket options for a disability ticket marked "P
+ cD" / "Personas con Discapacidad". Limited numbers. Venue also has a zone 
+ for deaf fans.\nCompanion: PcD tickets are for the disabled person and the
+ ir companion\; price not stated.\nContact venue/promoter directly? Only if
+  no PcD tickets show online\nWho: OCESA (promoter)\nEmail: None published\
+ nAlso: OCESA's contact email is on the guide below but hidden by the site\
+ ; I could not read it.\nSource: https://www.sopitas.com/noticias/guia-comp
+ rar-boletos-discapacidad-persona-conciertos-festivales/amp/\nNote: From a 
+ Mexican news guide\, not an official OCESA page. Moderate confidence.
+URL:https://www.ticketmaster.com.mx/u2-boletos/artist/736365
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270310@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:U2: São Paulo\, Estádio MorumBIS
+LOCATION:Estádio MorumBIS\, São Paulo\, Brazil
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  5 of 60 (Night 1 of 4)\nSupport: Beck\nTicket status on U2.com: Sold out 
+ (packages only)\nTickets: https://www.ticketmaster.com.br/event/u2\nTicket
+  seller: Ticketmaster Brasil\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: No p
+ ublished U2-specific process found. Ticketmaster Brasil sells PCD (pessoa 
+ com deficiência) tickets as a ticket type for each sector. Brazilian law 
+ gives disabled people half-price (meia-entrada) tickets.\nCompanion: Under
+  Brazilian law a companion\, where needed\, also gets meia-entrada (half p
+ rice).\nContact venue/promoter directly? Unclear: check Ticketmaster Brasi
+ l\nWho: Ticketmaster Brasil\nEmail: None published\nAlso: Ticketmaster box
+  office: Ibirapuera Shopping\, Av. Ibirapuera 3103\, São Paulo\nSource: h
+ ttps://bpmoney.com.br/noticias/u2-brasil-venda-geral-ingressos-morumbis-co
+ mo-comprar/\nNote: Low confidence: no official accessibility page found fo
+ r this show.
+URL:https://www.ticketmaster.com.br/event/u2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270312@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:U2: São Paulo\, Estádio MorumBIS
+LOCATION:Estádio MorumBIS\, São Paulo\, Brazil
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  6 of 60 (Night 2 of 4)\nSupport: Beck\nTicket status on U2.com: Sold out 
+ (packages only)\nTickets: https://www.ticketmaster.com.br/event/u2\nTicket
+  seller: Ticketmaster Brasil\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: No p
+ ublished U2-specific process found. Ticketmaster Brasil sells PCD (pessoa 
+ com deficiência) tickets as a ticket type for each sector. Brazilian law 
+ gives disabled people half-price (meia-entrada) tickets.\nCompanion: Under
+  Brazilian law a companion\, where needed\, also gets meia-entrada (half p
+ rice).\nContact venue/promoter directly? Unclear: check Ticketmaster Brasi
+ l\nWho: Ticketmaster Brasil\nEmail: None published\nAlso: Ticketmaster box
+  office: Ibirapuera Shopping\, Av. Ibirapuera 3103\, São Paulo\nSource: h
+ ttps://bpmoney.com.br/noticias/u2-brasil-venda-geral-ingressos-morumbis-co
+ mo-comprar/\nNote: Low confidence: no official accessibility page found fo
+ r this show.
+URL:https://www.ticketmaster.com.br/event/u2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270314@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:U2: São Paulo\, Estádio MorumBIS
+LOCATION:Estádio MorumBIS\, São Paulo\, Brazil
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  7 of 60 (Night 3 of 4)\nSupport: Beck\nTicket status on U2.com: Sold out 
+ (packages only)\nTickets: https://www.ticketmaster.com.br/event/u2\nTicket
+  seller: Ticketmaster Brasil\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: No p
+ ublished U2-specific process found. Ticketmaster Brasil sells PCD (pessoa 
+ com deficiência) tickets as a ticket type for each sector. Brazilian law 
+ gives disabled people half-price (meia-entrada) tickets.\nCompanion: Under
+  Brazilian law a companion\, where needed\, also gets meia-entrada (half p
+ rice).\nContact venue/promoter directly? Unclear: check Ticketmaster Brasi
+ l\nWho: Ticketmaster Brasil\nEmail: None published\nAlso: Ticketmaster box
+  office: Ibirapuera Shopping\, Av. Ibirapuera 3103\, São Paulo\nSource: h
+ ttps://bpmoney.com.br/noticias/u2-brasil-venda-geral-ingressos-morumbis-co
+ mo-comprar/\nNote: Low confidence: no official accessibility page found fo
+ r this show.
+URL:https://www.ticketmaster.com.br/event/u2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270316@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:U2: São Paulo\, Estádio MorumBIS
+LOCATION:Estádio MorumBIS\, São Paulo\, Brazil
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  8 of 60 (Night 4 of 4)\nSupport: Beck\nTicket status on U2.com: Sold out 
+ (packages only)\nTickets: https://www.ticketmaster.com.br/event/u2\nTicket
+  seller: Ticketmaster Brasil\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: No p
+ ublished U2-specific process found. Ticketmaster Brasil sells PCD (pessoa 
+ com deficiência) tickets as a ticket type for each sector. Brazilian law 
+ gives disabled people half-price (meia-entrada) tickets.\nCompanion: Under
+  Brazilian law a companion\, where needed\, also gets meia-entrada (half p
+ rice).\nContact venue/promoter directly? Unclear: check Ticketmaster Brasi
+ l\nWho: Ticketmaster Brasil\nEmail: None published\nAlso: Ticketmaster box
+  office: Ibirapuera Shopping\, Av. Ibirapuera 3103\, São Paulo\nSource: h
+ ttps://bpmoney.com.br/noticias/u2-brasil-venda-geral-ingressos-morumbis-co
+ mo-comprar/\nNote: Low confidence: no official accessibility page found fo
+ r this show.
+URL:https://www.ticketmaster.com.br/event/u2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270323@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:U2: Buenos Aires\, Estadio River Plate
+LOCATION:Estadio River Plate\, Buenos Aires\, Argentina
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  9 of 60 (Night 1 of 4)\nSupport: Beck\nTicket status on U2.com: Sold out\
+ nTickets: https://www.u2.com/pages/tours\nTicket seller: All Access (promo
+ ter DF Entertainment)\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: No advance 
+ booking. Wheelchair users or others with reduced mobility who hold a CUD (
+ Argentine disability certificate) buy the cheapest ticket and show the cer
+ tificate on the day. The accessible area is first come\, first served.\nCo
+ mpanion: Companion also buys the cheapest ticket.\nContact venue/promoter 
+ directly? No\nWho: DF Entertainment (entry details posted on its official 
+ account before the show)\nEmail: None published\nSource: https://www.allac
+ cess.com.ar/event/u2\nNote: Taken from the U2 ticket page itself. A CUD is
+  an Argentine document\, so as a visitor you should ask DF Entertainment w
+ hat they accept instead.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270325@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:U2: Buenos Aires\, Estadio River Plate
+LOCATION:Estadio River Plate\, Buenos Aires\, Argentina
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  10 of 60 (Night 2 of 4)\nSupport: Beck\nTicket status on U2.com: Sold out
+ \nTickets: https://www.u2.com/pages/tours\nTicket seller: All Access (prom
+ oter DF Entertainment)\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: No advance
+  booking. Wheelchair users or others with reduced mobility who hold a CUD 
+ (Argentine disability certificate) buy the cheapest ticket and show the ce
+ rtificate on the day. The accessible area is first come\, first served.\nC
+ ompanion: Companion also buys the cheapest ticket.\nContact venue/promoter
+  directly? No\nWho: DF Entertainment (entry details posted on its official
+  account before the show)\nEmail: None published\nSource: https://www.alla
+ ccess.com.ar/event/u2\nNote: Taken from the U2 ticket page itself. A CUD i
+ s an Argentine document\, so as a visitor you should ask DF Entertainment 
+ what they accept instead.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270327@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:U2: Buenos Aires\, Estadio River Plate
+LOCATION:Estadio River Plate\, Buenos Aires\, Argentina
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  11 of 60 (Night 3 of 4)\nSupport: Beck\nTicket status on U2.com: Sold out
+ \nTickets: https://www.u2.com/pages/tours\nTicket seller: All Access (prom
+ oter DF Entertainment)\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: No advance
+  booking. Wheelchair users or others with reduced mobility who hold a CUD 
+ (Argentine disability certificate) buy the cheapest ticket and show the ce
+ rtificate on the day. The accessible area is first come\, first served.\nC
+ ompanion: Companion also buys the cheapest ticket.\nContact venue/promoter
+  directly? No\nWho: DF Entertainment (entry details posted on its official
+  account before the show)\nEmail: None published\nSource: https://www.alla
+ ccess.com.ar/event/u2\nNote: Taken from the U2 ticket page itself. A CUD i
+ s an Argentine document\, so as a visitor you should ask DF Entertainment 
+ what they accept instead.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270329@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:U2: Buenos Aires\, Estadio River Plate
+LOCATION:Estadio River Plate\, Buenos Aires\, Argentina
+DESCRIPTION:The Greatest Show On Earth World Tour\nLatin America leg\, show
+  12 of 60 (Night 4 of 4)\nSupport: Beck\nTicket status on U2.com: Tickets\
+ nTickets: https://www.allaccess.com.ar/event/u2\nTicket seller: All Access
+  (promoter DF Entertainment)\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: No a
+ dvance booking. Wheelchair users or others with reduced mobility who hold 
+ a CUD (Argentine disability certificate) buy the cheapest ticket and show 
+ the certificate on the day. The accessible area is first come\, first serv
+ ed.\nCompanion: Companion also buys the cheapest ticket.\nContact venue/pr
+ omoter directly? No\nWho: DF Entertainment (entry details posted on its of
+ ficial account before the show)\nEmail: None published\nSource: https://ww
+ w.allaccess.com.ar/event/u2\nNote: Taken from the U2 ticket page itself. A
+  CUD is an Argentine document\, so as a visitor you should ask DF Entertai
+ nment what they accept instead.
+URL:https://www.allaccess.com.ar/event/u2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270426@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:U2: Solna\, Strawberry Arena
+LOCATION:Strawberry Arena\, Solna\, Sweden
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 1
+ 3 of 60 (Night 1 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.se/artist/u2-bilje
+ tter/2257\nTicket seller: Ticketmaster Sverige / Stockholm Live\n\nWHEELCH
+ AIR / ACCESSIBLE TICKETS\nHow: Book a wheelchair space on the event page a
+ t strawberryarena.se or in the Stockholm Live app. If that option isn't th
+ ere\, email Stockholm Live. Ticketmaster phone line is open weekdays 09:00
+  to 13:00.\nCompanion: One companion included in the wheelchair ticket pri
+ ce\, seated next to or behind the space.\nContact venue/promoter directly?
+  Only if not offered online\nWho: Stockholm Live (venue operator)\nEmail: 
+ info@stockholmlive.com\nPhone: +46 776 70 77 77 (Ticketmaster)\nAlso: Tick
+ et support: biljett@friendsarena.se\nSource: https://strawberryarena.se/en
+ /your-visit/accessibility/\nNote: Official venue page.
+URL:https://www.ticketmaster.se/artist/u2-biljetter/2257
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270428@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:U2: Solna\, Strawberry Arena
+LOCATION:Strawberry Arena\, Solna\, Sweden
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 1
+ 4 of 60 (Night 2 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.se/artist/u2-bilje
+ tter/2257\nTicket seller: Ticketmaster Sverige / Stockholm Live\n\nWHEELCH
+ AIR / ACCESSIBLE TICKETS\nHow: Book a wheelchair space on the event page a
+ t strawberryarena.se or in the Stockholm Live app. If that option isn't th
+ ere\, email Stockholm Live. Ticketmaster phone line is open weekdays 09:00
+  to 13:00.\nCompanion: One companion included in the wheelchair ticket pri
+ ce\, seated next to or behind the space.\nContact venue/promoter directly?
+  Only if not offered online\nWho: Stockholm Live (venue operator)\nEmail: 
+ info@stockholmlive.com\nPhone: +46 776 70 77 77 (Ticketmaster)\nAlso: Tick
+ et support: biljett@friendsarena.se\nSource: https://strawberryarena.se/en
+ /your-visit/accessibility/\nNote: Official venue page.
+URL:https://www.ticketmaster.se/artist/u2-biljetter/2257
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270430@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:U2: Solna\, Strawberry Arena
+LOCATION:Strawberry Arena\, Solna\, Sweden
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 1
+ 5 of 60 (Night 3 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Tick
+ ets and packages\nTickets: https://www.ticketmaster.se/event/1067729046\nT
+ icket seller: Ticketmaster Sverige / Stockholm Live\n\nWHEELCHAIR / ACCESS
+ IBLE TICKETS\nHow: Book a wheelchair space on the event page at strawberry
+ arena.se or in the Stockholm Live app. If that option isn't there\, email 
+ Stockholm Live. Ticketmaster phone line is open weekdays 09:00 to 13:00.\n
+ Companion: One companion included in the wheelchair ticket price\, seated 
+ next to or behind the space.\nContact venue/promoter directly? Only if not
+  offered online\nWho: Stockholm Live (venue operator)\nEmail: info@stockho
+ lmlive.com\nPhone: +46 776 70 77 77 (Ticketmaster)\nAlso: Ticket support: 
+ biljett@friendsarena.se\nSource: https://strawberryarena.se/en/your-visit/
+ accessibility/\nNote: Official venue page.
+URL:https://www.ticketmaster.se/event/1067729046
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270505@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:U2: Saint-Denis\, Stade de France
+LOCATION:Stade de France\, Saint-Denis\, France
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 1
+ 6 of 60 (Night 1 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.fr/fr/liste/u2-the
+ -greatest-show-on-earth-world-tour-billet/idlist/6690/idtier/4827637\nTick
+ et seller: Ticketmaster France / Stade de France\n\nWHEELCHAIR / ACCESSIBL
+ E TICKETS\nHow: Book online: on general-sale day click "PSH booking" on th
+ e Stade de France event page\, pick disability type\, and book your seat a
+ nd companion seat together. Then email proof of disability (French CMI car
+ d or equivalent) within 7 days. No bookings by email or phone.\nCompanion:
+  Companion seat booked at the same time\; the page doesn't say if it is fr
+ ee (free entry applies to sport\, not international concerts).\nContact ve
+ nue/promoter directly? Yes: email proof within 7 days of booking\nWho: Sta
+ de de France PSH (disabled spectators) team\nEmail: psh@stadefrance.fr\nAl
+ so: https://www.stadefrance.com/en/tickets\nSource: https://www.stadefranc
+ e.com/en/accessible-info/how-book-your-tickets\nNote: Official venue page.
+  Ask psh@stadefrance.fr whether a non-French disability card is accepted.
+URL:https://www.ticketmaster.fr/fr/liste/u2-the-greatest-show-on-earth-worl
+ d-tour-billet/idlist/6690/idtier/4827637
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270508@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:U2: Saint-Denis\, Stade de France
+LOCATION:Stade de France\, Saint-Denis\, France
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 1
+ 7 of 60 (Night 2 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ticketmaster
+  France / Stade de France\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Book on
+ line: on general-sale day click "PSH booking" on the Stade de France event
+  page\, pick disability type\, and book your seat and companion seat toget
+ her. Then email proof of disability (French CMI card or equivalent) within
+  7 days. No bookings by email or phone.\nCompanion: Companion seat booked 
+ at the same time\; the page doesn't say if it is free (free entry applies 
+ to sport\, not international concerts).\nContact venue/promoter directly? 
+ Yes: email proof within 7 days of booking\nWho: Stade de France PSH (disab
+ led spectators) team\nEmail: psh@stadefrance.fr\nAlso: https://www.stadefr
+ ance.com/en/tickets\nSource: https://www.stadefrance.com/en/accessible-inf
+ o/how-book-your-tickets\nNote: Official venue page. Ask psh@stadefrance.fr
+  whether a non-French disability card is accepted.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270509@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:U2: Saint-Denis\, Stade de France
+LOCATION:Stade de France\, Saint-Denis\, France
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 1
+ 8 of 60 (Night 3 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.fr/fr/liste/u2-the
+ -greatest-show-on-earth-world-tour-billet/idlist/6690\nTicket seller: Tick
+ etmaster France / Stade de France\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow:
+  Book online: on general-sale day click "PSH booking" on the Stade de Fran
+ ce event page\, pick disability type\, and book your seat and companion se
+ at together. Then email proof of disability (French CMI card or equivalent
+ ) within 7 days. No bookings by email or phone.\nCompanion: Companion seat
+  booked at the same time\; the page doesn't say if it is free (free entry 
+ applies to sport\, not international concerts).\nContact venue/promoter di
+ rectly? Yes: email proof within 7 days of booking\nWho: Stade de France PS
+ H (disabled spectators) team\nEmail: psh@stadefrance.fr\nAlso: https://www
+ .stadefrance.com/en/tickets\nSource: https://www.stadefrance.com/en/access
+ ible-info/how-book-your-tickets\nNote: Official venue page. Ask psh@stadef
+ rance.fr whether a non-French disability card is accepted.
+URL:https://www.ticketmaster.fr/fr/liste/u2-the-greatest-show-on-earth-worl
+ d-tour-billet/idlist/6690
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270513@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:U2: Barcelona\, Estadi Olímpic Lluís Companys
+LOCATION:Estadi Olímpic Lluís Companys\, Barcelona\, Spain
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 1
+ 9 of 60 (Night 1 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.es/event/127138548
+ 0\nTicket seller: Ticketmaster España\n\nWHEELCHAIR / ACCESSIBLE TICKETS\
+ nHow: Buy PRM (reduced mobility) tickets through the official sales channe
+ l linked from the venue's event calendar. Limited numbers. If PRM tickets 
+ are sold out and you use a wheelchair\, contact the venue.\nCompanion: PRM
+  ticket covers the holder plus one companion.\nContact venue/promoter dire
+ ctly? Only if PRM tickets are sold out\nWho: Estadi Olímpic (venue)\nEmai
+ l: None published\nPhone: +34 93 426 20 89\nAlso: https://estadiolimpic.ba
+ rcelona/en/contact/contact-with-us\nSource: https://estadiolimpic.barcelon
+ a/en/information/special-assistance\nNote: Official venue page.
+URL:https://www.ticketmaster.es/event/1271385480
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270515@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:U2: Barcelona\, Estadi Olímpic Lluís Companys
+LOCATION:Estadi Olímpic Lluís Companys\, Barcelona\, Spain
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 2
+ 0 of 60 (Night 2 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.es/event/180682429
+ \nTicket seller: Ticketmaster España\n\nWHEELCHAIR / ACCESSIBLE TICKETS\n
+ How: Buy PRM (reduced mobility) tickets through the official sales channel
+  linked from the venue's event calendar. Limited numbers. If PRM tickets a
+ re sold out and you use a wheelchair\, contact the venue.\nCompanion: PRM 
+ ticket covers the holder plus one companion.\nContact venue/promoter direc
+ tly? Only if PRM tickets are sold out\nWho: Estadi Olímpic (venue)\nEmail
+ : None published\nPhone: +34 93 426 20 89\nAlso: https://estadiolimpic.bar
+ celona/en/contact/contact-with-us\nSource: https://estadiolimpic.barcelona
+ /en/information/special-assistance\nNote: Official venue page.
+URL:https://www.ticketmaster.es/event/180682429
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270517@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:U2: Barcelona\, Estadi Olímpic Lluís Companys
+LOCATION:Estadi Olímpic Lluís Companys\, Barcelona\, Spain
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 2
+ 1 of 60 (Night 3 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Tick
+ ets and packages\nTickets: https://www.ticketmaster.es/event/2009325084\nT
+ icket seller: Ticketmaster España\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow
+ : Buy PRM (reduced mobility) tickets through the official sales channel li
+ nked from the venue's event calendar. Limited numbers. If PRM tickets are 
+ sold out and you use a wheelchair\, contact the venue.\nCompanion: PRM tic
+ ket covers the holder plus one companion.\nContact venue/promoter directly
+ ? Only if PRM tickets are sold out\nWho: Estadi Olímpic (venue)\nEmail: N
+ one published\nPhone: +34 93 426 20 89\nAlso: https://estadiolimpic.barcel
+ ona/en/contact/contact-with-us\nSource: https://estadiolimpic.barcelona/en
+ /information/special-assistance\nNote: Official venue page.
+URL:https://www.ticketmaster.es/event/2009325084
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270522@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:U2: Seville\, Estadio La Cartuja
+LOCATION:Estadio La Cartuja\, Seville\, Spain
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 2
+ 2 of 60 (Night 1 of 2)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.es/event/902239771
+ \nTicket seller: Ticketmaster España\n\nWHEELCHAIR / ACCESSIBLE TICKETS\n
+ How: No published accessibility process found for this show or venue. Chec
+ k the Ticketmaster ES event page for a PMR (movilidad reducida) ticket typ
+ e.\nCompanion: Not stated.\nContact venue/promoter directly? Unclear: chec
+ k with Ticketmaster ES / Live Nation Spain\nWho: Ticketmaster España / Li
+ ve Nation Spain\nEmail: None published\nNote: Low confidence: nothing offi
+ cial found.
+URL:https://www.ticketmaster.es/event/902239771
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270524@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:U2: Seville\, Estadio La Cartuja
+LOCATION:Estadio La Cartuja\, Seville\, Spain
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 2
+ 3 of 60 (Night 2 of 2)\nSupport: Wolf Alice\nTicket status on U2.com: Tick
+ ets and packages\nTickets: https://www.ticketmaster.es/event/1513724018\nT
+ icket seller: Ticketmaster España\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow
+ : No published accessibility process found for this show or venue. Check t
+ he Ticketmaster ES event page for a PMR (movilidad reducida) ticket type.\
+ nCompanion: Not stated.\nContact venue/promoter directly? Unclear: check w
+ ith Ticketmaster ES / Live Nation Spain\nWho: Ticketmaster España / Live 
+ Nation Spain\nEmail: None published\nNote: Low confidence: nothing officia
+ l found.
+URL:https://www.ticketmaster.es/event/1513724018
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270527@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:U2: Lisbon\, Estádio da Luz
+LOCATION:Estádio da Luz\, Lisbon\, Portugal
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 2
+ 4 of 60 (Night 1 of 2)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Blueticket (
+ MEO) / Live Nation Portugal\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: No pu
+ blished accessibility process found for this show. Check the Blueticket ev
+ ent page for a reduced-mobility (mobilidade reduzida) ticket type\, or ask
+  Live Nation Portugal.\nCompanion: Not stated.\nContact venue/promoter dir
+ ectly? Unclear: check with Live Nation Portugal\nWho: Live Nation Portugal
+ \nEmail: None published\nNote: Low confidence: nothing official found.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270528@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:U2: Lisbon\, Estádio da Luz
+LOCATION:Estádio da Luz\, Lisbon\, Portugal
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 2
+ 5 of 60 (Night 2 of 2)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://blueticket.meo.pt/pt/event/16844\nT
+ icket seller: Blueticket (MEO) / Live Nation Portugal\n\nWHEELCHAIR / ACCE
+ SSIBLE TICKETS\nHow: No published accessibility process found for this sho
+ w. Check the Blueticket event page for a reduced-mobility (mobilidade redu
+ zida) ticket type\, or ask Live Nation Portugal.\nCompanion: Not stated.\n
+ Contact venue/promoter directly? Unclear: check with Live Nation Portugal\
+ nWho: Live Nation Portugal\nEmail: None published\nNote: Low confidence: n
+ othing official found.
+URL:https://blueticket.meo.pt/pt/event/16844
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270605@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:U2: Amsterdam\, Johan Cruijff ArenA
+LOCATION:Johan Cruijff ArenA\, Amsterdam\, Netherlands
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 2
+ 6 of 60 (Night 1 of 4)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ticketmaster
+  NL (promoter MOJO)\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Concerts sell
+  dedicated "Wheelchair/Companion Places" tickets for the viewing platform.
+  Holders of normal tickets can ask for a platform place through Livecrowd 
+ (MOJO's help service). Wheelchair users with ring tickets enter via Entran
+ ce H with a lift.\nCompanion: Wheelchair seat always includes one companio
+ n place\; the companion still needs a ticket.\nContact venue/promoter dire
+ ctly? Only to request a platform place with a normal ticket\nWho: MOJO via
+  Livecrowd\; Johan Cruijff ArenA contact form\nEmail: None published\nPhon
+ e: +31 20 311 1333 (venue)\nAlso: https://www.johancruijffarena.nl/en/cont
+ act/\nSource: https://www.johancruijffarena.nl/en/accessibility/ \; https:
+ //www.mojo.nl/english-pages/stray-kids-traffic-info-english\nNote: MOJO de
+ tails come from another stadium show (Stray Kids). Likely the same for U2 
+ but check.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270606@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:U2: Amsterdam\, Johan Cruijff ArenA
+LOCATION:Johan Cruijff ArenA\, Amsterdam\, Netherlands
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 2
+ 7 of 60 (Night 2 of 4)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ticketmaster
+  NL (promoter MOJO)\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Concerts sell
+  dedicated "Wheelchair/Companion Places" tickets for the viewing platform.
+  Holders of normal tickets can ask for a platform place through Livecrowd 
+ (MOJO's help service). Wheelchair users with ring tickets enter via Entran
+ ce H with a lift.\nCompanion: Wheelchair seat always includes one companio
+ n place\; the companion still needs a ticket.\nContact venue/promoter dire
+ ctly? Only to request a platform place with a normal ticket\nWho: MOJO via
+  Livecrowd\; Johan Cruijff ArenA contact form\nEmail: None published\nPhon
+ e: +31 20 311 1333 (venue)\nAlso: https://www.johancruijffarena.nl/en/cont
+ act/\nSource: https://www.johancruijffarena.nl/en/accessibility/ \; https:
+ //www.mojo.nl/english-pages/stray-kids-traffic-info-english\nNote: MOJO de
+ tails come from another stadium show (Stray Kids). Likely the same for U2 
+ but check.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270609@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:U2: Amsterdam\, Johan Cruijff ArenA
+LOCATION:Johan Cruijff ArenA\, Amsterdam\, Netherlands
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 2
+ 8 of 60 (Night 3 of 4)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ticketmaster
+  NL (promoter MOJO)\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Concerts sell
+  dedicated "Wheelchair/Companion Places" tickets for the viewing platform.
+  Holders of normal tickets can ask for a platform place through Livecrowd 
+ (MOJO's help service). Wheelchair users with ring tickets enter via Entran
+ ce H with a lift.\nCompanion: Wheelchair seat always includes one companio
+ n place\; the companion still needs a ticket.\nContact venue/promoter dire
+ ctly? Only to request a platform place with a normal ticket\nWho: MOJO via
+  Livecrowd\; Johan Cruijff ArenA contact form\nEmail: None published\nPhon
+ e: +31 20 311 1333 (venue)\nAlso: https://www.johancruijffarena.nl/en/cont
+ act/\nSource: https://www.johancruijffarena.nl/en/accessibility/ \; https:
+ //www.mojo.nl/english-pages/stray-kids-traffic-info-english\nNote: MOJO de
+ tails come from another stadium show (Stray Kids). Likely the same for U2 
+ but check.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270611@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:U2: Amsterdam\, Johan Cruijff ArenA
+LOCATION:Johan Cruijff ArenA\, Amsterdam\, Netherlands
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 2
+ 9 of 60 (Night 4 of 4)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.nl/event/100580615
+ \nTicket seller: Ticketmaster NL (promoter MOJO)\n\nWHEELCHAIR / ACCESSIBL
+ E TICKETS\nHow: Concerts sell dedicated "Wheelchair/Companion Places" tick
+ ets for the viewing platform. Holders of normal tickets can ask for a plat
+ form place through Livecrowd (MOJO's help service). Wheelchair users with 
+ ring tickets enter via Entrance H with a lift.\nCompanion: Wheelchair seat
+  always includes one companion place\; the companion still needs a ticket.
+ \nContact venue/promoter directly? Only to request a platform place with a
+  normal ticket\nWho: MOJO via Livecrowd\; Johan Cruijff ArenA contact form
+ \nEmail: None published\nPhone: +31 20 311 1333 (venue)\nAlso: https://www
+ .johancruijffarena.nl/en/contact/\nSource: https://www.johancruijffarena.n
+ l/en/accessibility/ \; https://www.mojo.nl/english-pages/stray-kids-traffi
+ c-info-english\nNote: MOJO details come from another stadium show (Stray K
+ ids). Likely the same for U2 but check.
+URL:https://www.ticketmaster.nl/event/100580615
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270618@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:U2: London\, Tottenham Hotspur Stadium
+LOCATION:Tottenham Hotspur Stadium\, London\, United Kingdom
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 3
+ 0 of 60 (Night 1 of 4)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Tottenham Ho
+ tspur Stadium (access tickets sold only by the stadium)\n\nWHEELCHAIR / AC
+ CESSIBLE TICKETS\nHow: Accessible Area tickets are sold only by the stadiu
+ m\, not Ticketmaster: use "BUY ACCESS TICKETS" on the stadium's event page
+ . First register with the Nimbus Access Card and link it to a Spurs accoun
+ t. Wheelchair space requests after purchase go through an online form.\nCo
+ mpanion: PA (personal assistant) ticket free in dedicated accessible areas
+ \, but you must select it when booking. A second PA needs a +2 symbol on y
+ our Access Card.\nContact venue/promoter directly? Yes: access tickets are
+  sold only by the stadium\nWho: Tottenham Hotspur Access Team\nEmail: acce
+ ss@tottenhamhotspur.com\nAlso: Access Card team: cards@accesscard.online \
+ ; Nimbus guide: https://www.tottenhamhotspurstadium.com/plan-your-visit/ac
+ cessibility/nimbus/\nSource: https://www.tottenhamhotspurstadium.com/plan-
+ your-visit/accessibility\nNote: Official venue page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270619@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:U2: London\, Tottenham Hotspur Stadium
+LOCATION:Tottenham Hotspur Stadium\, London\, United Kingdom
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 3
+ 1 of 60 (Night 2 of 4)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Tottenham Ho
+ tspur Stadium (access tickets sold only by the stadium)\n\nWHEELCHAIR / AC
+ CESSIBLE TICKETS\nHow: Accessible Area tickets are sold only by the stadiu
+ m\, not Ticketmaster: use "BUY ACCESS TICKETS" on the stadium's event page
+ . First register with the Nimbus Access Card and link it to a Spurs accoun
+ t. Wheelchair space requests after purchase go through an online form.\nCo
+ mpanion: PA (personal assistant) ticket free in dedicated accessible areas
+ \, but you must select it when booking. A second PA needs a +2 symbol on y
+ our Access Card.\nContact venue/promoter directly? Yes: access tickets are
+  sold only by the stadium\nWho: Tottenham Hotspur Access Team\nEmail: acce
+ ss@tottenhamhotspur.com\nAlso: Access Card team: cards@accesscard.online \
+ ; Nimbus guide: https://www.tottenhamhotspurstadium.com/plan-your-visit/ac
+ cessibility/nimbus/\nSource: https://www.tottenhamhotspurstadium.com/plan-
+ your-visit/accessibility\nNote: Official venue page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270622@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:U2: London\, Tottenham Hotspur Stadium
+LOCATION:Tottenham Hotspur Stadium\, London\, United Kingdom
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 3
+ 2 of 60 (Night 3 of 4)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.co.uk/u2-the-great
+ est-show-on-earth-london-22-06-2027/event/3500655E954F8639\nTicket seller:
+  Tottenham Hotspur Stadium (access tickets sold only by the stadium)\n\nWH
+ EELCHAIR / ACCESSIBLE TICKETS\nHow: Accessible Area tickets are sold only 
+ by the stadium\, not Ticketmaster: use "BUY ACCESS TICKETS" on the stadium
+ 's event page. First register with the Nimbus Access Card and link it to a
+  Spurs account. Wheelchair space requests after purchase go through an onl
+ ine form.\nCompanion: PA (personal assistant) ticket free in dedicated acc
+ essible areas\, but you must select it when booking. A second PA needs a +
+ 2 symbol on your Access Card.\nContact venue/promoter directly? Yes: acces
+ s tickets are sold only by the stadium\nWho: Tottenham Hotspur Access Team
+ \nEmail: access@tottenhamhotspur.com\nAlso: Access Card team: cards@access
+ card.online \; Nimbus guide: https://www.tottenhamhotspurstadium.com/plan-
+ your-visit/accessibility/nimbus/\nSource: https://www.tottenhamhotspurstad
+ ium.com/plan-your-visit/accessibility\nNote: Official venue page.
+URL:https://www.ticketmaster.co.uk/u2-the-greatest-show-on-earth-london-22-
+ 06-2027/event/3500655E954F8639
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270625@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:U2: London\, Tottenham Hotspur Stadium
+LOCATION:Tottenham Hotspur Stadium\, London\, United Kingdom
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 3
+ 3 of 60 (Night 4 of 4)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.co.uk/event/350065
+ 5E9D499443\nTicket seller: Tottenham Hotspur Stadium (access tickets sold 
+ only by the stadium)\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Accessible A
+ rea tickets are sold only by the stadium\, not Ticketmaster: use "BUY ACCE
+ SS TICKETS" on the stadium's event page. First register with the Nimbus Ac
+ cess Card and link it to a Spurs account. Wheelchair space requests after 
+ purchase go through an online form.\nCompanion: PA (personal assistant) ti
+ cket free in dedicated accessible areas\, but you must select it when book
+ ing. A second PA needs a +2 symbol on your Access Card.\nContact venue/pro
+ moter directly? Yes: access tickets are sold only by the stadium\nWho: Tot
+ tenham Hotspur Access Team\nEmail: access@tottenhamhotspur.com\nAlso: Acce
+ ss Card team: cards@accesscard.online \; Nimbus guide: https://www.tottenh
+ amhotspurstadium.com/plan-your-visit/accessibility/nimbus/\nSource: https:
+ //www.tottenhamhotspurstadium.com/plan-your-visit/accessibility\nNote: Off
+ icial venue page.
+URL:https://www.ticketmaster.co.uk/event/3500655E9D499443
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270630@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:U2: Berlin\, Olympiastadion
+LOCATION:Olympiastadion\, Berlin\, Germany
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 3
+ 4 of 60 (Night 1 of 2)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ticketmaster
+  Deutschland (promoter Live Nation)\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHo
+ w: No online wheelchair booking described. Check the Ticketmaster event in
+ fo for a separate wheelchair booking line\; otherwise email Live Nation. W
+ heelchair places are in the lower ring of the east stand near the Marathon
+ tor\, block N opposite\, and the VIP stand.\nCompanion: Live Nation says s
+ everely disabled people (B or Bl marking) and wheelchair users usually get
+  a free companion ticket.\nContact venue/promoter directly? Yes\nWho: Live
+  Nation Germany (promoter)\; Olympiastadion for venue questions\nEmail: in
+ fo@livenation.de\nAlso: Venue accessibility questions: info@olympiastadion
+ .berlin\nSource: https://www.livenation.de/en/CustomerService \; https://o
+ lympiastadion.berlin/barrierefreiheit/\nNote: Official promoter and venue 
+ pages.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270701@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:U2: Berlin\, Olympiastadion
+LOCATION:Olympiastadion\, Berlin\, Germany
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 3
+ 5 of 60 (Night 2 of 2)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out (packages only)\nTickets: https://www.ticketmaster.de/event/95871536\
+ nTicket seller: Ticketmaster Deutschland (promoter Live Nation)\n\nWHEELCH
+ AIR / ACCESSIBLE TICKETS\nHow: No online wheelchair booking described. Che
+ ck the Ticketmaster event info for a separate wheelchair booking line\; ot
+ herwise email Live Nation. Wheelchair places are in the lower ring of the 
+ east stand near the Marathontor\, block N opposite\, and the VIP stand.\nC
+ ompanion: Live Nation says severely disabled people (B or Bl marking) and 
+ wheelchair users usually get a free companion ticket.\nContact venue/promo
+ ter directly? Yes\nWho: Live Nation Germany (promoter)\; Olympiastadion fo
+ r venue questions\nEmail: info@livenation.de\nAlso: Venue accessibility qu
+ estions: info@olympiastadion.berlin\nSource: https://www.livenation.de/en/
+ CustomerService \; https://olympiastadion.berlin/barrierefreiheit/\nNote: 
+ Official promoter and venue pages.
+URL:https://www.ticketmaster.de/event/95871536
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270705@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:U2: Milan\, Stadio San Siro
+LOCATION:Stadio San Siro\, Milan\, Italy
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 3
+ 6 of 60 (Night 1 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Live Nation 
+ Italia / Ticketmaster Italia\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Send
+  an email request to Live Nation Italy with: your name\, which Milan show\
+ , email and phone\, whether you use a wheelchair\, and proof of disability
+  (you can cover sensitive parts). Repeat for each show. Places are limited
+  and given in order of request\; confirmed by email.\nCompanion: One adult
+  carer allowed.\nContact venue/promoter directly? Yes: email request\nWho:
+  Live Nation Italia (promoter)\nEmail: francesca.simone@livenation.it\nPho
+ ne: +39 02 5300 6501 (10:00-12:30\, 13:30-17:00)\nSource: https://livenati
+ on.it/en/customerservice\nNote: Official promoter page\, but a saved copy 
+ of unknown date and a named staff email: confirm it is current before rely
+ ing on it.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270706@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:U2: Milan\, Stadio San Siro
+LOCATION:Stadio San Siro\, Milan\, Italy
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 3
+ 7 of 60 (Night 2 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Sold
+  out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Live Nation 
+ Italia / Ticketmaster Italia\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Send
+  an email request to Live Nation Italy with: your name\, which Milan show\
+ , email and phone\, whether you use a wheelchair\, and proof of disability
+  (you can cover sensitive parts). Repeat for each show. Places are limited
+  and given in order of request\; confirmed by email.\nCompanion: One adult
+  carer allowed.\nContact venue/promoter directly? Yes: email request\nWho:
+  Live Nation Italia (promoter)\nEmail: francesca.simone@livenation.it\nPho
+ ne: +39 02 5300 6501 (10:00-12:30\, 13:30-17:00)\nSource: https://livenati
+ on.it/en/customerservice\nNote: Official promoter page\, but a saved copy 
+ of unknown date and a named staff email: confirm it is current before rely
+ ing on it.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270709@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:U2: Milan\, Stadio San Siro
+LOCATION:Stadio San Siro\, Milan\, Italy
+DESCRIPTION:The Greatest Show On Earth World Tour\nEurope & UK leg\, show 3
+ 8 of 60 (Night 3 of 3)\nSupport: Wolf Alice\nTicket status on U2.com: Tick
+ ets (Live Nation)\; packages (Ticketmaster)\nTickets: https://www.livenati
+ on.it/u2-tickets-adp7159\nTicket seller: Live Nation Italia / Ticketmaster
+  Italia\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Send an email request to 
+ Live Nation Italy with: your name\, which Milan show\, email and phone\, w
+ hether you use a wheelchair\, and proof of disability (you can cover sensi
+ tive parts). Repeat for each show. Places are limited and given in order o
+ f request\; confirmed by email.\nCompanion: One adult carer allowed.\nCont
+ act venue/promoter directly? Yes: email request\nWho: Live Nation Italia (
+ promoter)\nEmail: francesca.simone@livenation.it\nPhone: +39 02 5300 6501 
+ (10:00-12:30\, 13:30-17:00)\nSource: https://livenation.it/en/customerserv
+ ice\nNote: Official promoter page\, but a saved copy of unknown date and a
+  named staff email: confirm it is current before relying on it.
+URL:https://www.livenation.it/u2-tickets-adp7159
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270813@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:U2: Miami Gardens\, Hard Rock Stadium
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  39 of 60 (Night 1 of 2)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: Sold out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ti
+ cketmaster\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Use Ticketmaster's Acc
+ essible Tickets filter on the seat map. The venue lists wheelchair section
+ s and advises contacting the ticket office in advance.\nCompanion: Not sta
+ ted by venue (Ticketmaster sells companion seats with accessible seats).\n
+ Contact venue/promoter directly? Only if none online\nWho: Hard Rock Stadi
+ um ticket office / Guest Experience\nEmail: guestexperience@HardRockStadiu
+ m.com\nPhone: 305-943-6678 (ticket office)\; 305-943-8000\nAlso: Ticketmas
+ ter accessible line: (800) 877-7575\nSource: https://hardrockstadium.com/?
+ p=12703\nNote: Official venue page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270814@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:U2: Miami Gardens\, Hard Rock Stadium
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  40 of 60 (Night 2 of 2)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: General on-sale and packages\nTickets: https://www.ticketmaster.com/
+ event/0D0065716BED1B03\nTicket seller: Ticketmaster\n\nWHEELCHAIR / ACCESS
+ IBLE TICKETS\nHow: Use Ticketmaster's Accessible Tickets filter on the sea
+ t map. The venue lists wheelchair sections and advises contacting the tick
+ et office in advance.\nCompanion: Not stated by venue (Ticketmaster sells 
+ companion seats with accessible seats).\nContact venue/promoter directly? 
+ Only if none online\nWho: Hard Rock Stadium ticket office / Guest Experien
+ ce\nEmail: guestexperience@HardRockStadium.com\nPhone: 305-943-6678 (ticke
+ t office)\; 305-943-8000\nAlso: Ticketmaster accessible line: (800) 877-75
+ 75\nSource: https://hardrockstadium.com/?p=12703\nNote: Official venue pag
+ e.
+URL:https://www.ticketmaster.com/event/0D0065716BED1B03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270817@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:U2: Atlanta\, Mercedes-Benz Stadium
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  41 of 60\nSupport: Stephen Wilson Jr.\nTicket status on U2.com: Sold out\
+ nTickets: https://www.u2.com/pages/tours\nTicket seller: Ticketmaster\n\nW
+ HEELCHAIR / ACCESSIBLE TICKETS\nHow: Buy on Ticketmaster.com using the "sh
+ ow accessible tickets" toggle in the filters.\nCompanion: One companion se
+ at right next to the wheelchair space\; more up to the event limit nearby.
+ \nContact venue/promoter directly? No\nWho: Guest Services\nEmail: None pu
+ blished\nPhone: (470) 341-5000\, option 3\; event-day text (470) 444-0234\
+ nAlso: https://mercedesbenzstadium.com/contact\nSource: https://mercedesbe
+ nzstadium.com/accessibility\nNote: Official venue page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270820@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:U2: Baltimore\, M&T Bank Stadium
+LOCATION:M&T Bank Stadium\, Baltimore\, MD\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  42 of 60 (Night 1 of 2)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: Sold out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Se
+ atGeek\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Buy on SeatGeek using the 
+ "Accessible" filter and look for listings marked Wheelchair Accessible\, o
+ r call the stadium ticket office.\nCompanion: Not stated.\nContact venue/p
+ romoter directly? Only if none online\nWho: M&T Bank Stadium ticket office
+ \nEmail: None published\nPhone: 410-261-7283 (410-261-RAVE)\nAlso: https:/
+ /www.baltimoreravens.com/tickets/accessible-seating\nSource: https://suppo
+ rt.seatgeek.com/hc/en-us/articles/14090739306131-How-does-ADA-seating-work
+ -at-M-T-Bank-Stadium\nNote: Page is written for Ravens games\; check it ap
+ plies to concerts.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270822@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:U2: Baltimore\, M&T Bank Stadium
+LOCATION:M&T Bank Stadium\, Baltimore\, MD\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  43 of 60 (Night 2 of 2)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: General on-sale and packages\nTickets: https://seatgeek.com/u2-ticke
+ ts/baltimore-maryland-m-t-bank-stadium-2027-08-22-7-30-pm/concert/18992314
+ \nTicket seller: SeatGeek\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Buy on 
+ SeatGeek using the "Accessible" filter and look for listings marked Wheelc
+ hair Accessible\, or call the stadium ticket office.\nCompanion: Not state
+ d.\nContact venue/promoter directly? Only if none online\nWho: M&T Bank St
+ adium ticket office\nEmail: None published\nPhone: 410-261-7283 (410-261-R
+ AVE)\nAlso: https://www.baltimoreravens.com/tickets/accessible-seating\nSo
+ urce: https://support.seatgeek.com/hc/en-us/articles/14090739306131-How-do
+ es-ADA-seating-work-at-M-T-Bank-Stadium\nNote: Page is written for Ravens 
+ games\; check it applies to concerts.
+URL:https://seatgeek.com/u2-tickets/baltimore-maryland-m-t-bank-stadium-202
+ 7-08-22-7-30-pm/concert/18992314
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270826@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:U2: East Rutherford\, MetLife Stadium
+LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  44 of 60 (Night 1 of 3)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: Sold out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ti
+ cketmaster\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Use Ticketmaster's Acc
+ essible Tickets filter on the seat map. Email the stadium with access ques
+ tions.\nCompanion: Not stated by venue.\nContact venue/promoter directly? 
+ Only if none online\nWho: MetLife Stadium ADA team\nEmail: adainfo@metlife
+ stadium.com\nPhone: 201-559-1515\; TTY 866-410-5787\nAlso: Ticketmaster ac
+ cessible line: (800) 877-7575\nSource: https://www.nyctourism.com/articles
+ /accessibility-at-new-york-city-pro-sports-venues\nNote: Contact details f
+ rom NYC Tourism\, not the stadium's own site.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270828@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:U2: East Rutherford\, MetLife Stadium
+LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  45 of 60 (Night 2 of 3)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: Sold out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ti
+ cketmaster\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Use Ticketmaster's Acc
+ essible Tickets filter on the seat map. Email the stadium with access ques
+ tions.\nCompanion: Not stated by venue.\nContact venue/promoter directly? 
+ Only if none online\nWho: MetLife Stadium ADA team\nEmail: adainfo@metlife
+ stadium.com\nPhone: 201-559-1515\; TTY 866-410-5787\nAlso: Ticketmaster ac
+ cessible line: (800) 877-7575\nSource: https://www.nyctourism.com/articles
+ /accessibility-at-new-york-city-pro-sports-venues\nNote: Contact details f
+ rom NYC Tourism\, not the stadium's own site.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270830@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:U2: East Rutherford\, MetLife Stadium
+LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  46 of 60 (Night 3 of 3)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: General on-sale and packages\nTickets: https://www.ticketmaster.com/
+ event/00006579A4295FCA\nTicket seller: Ticketmaster\n\nWHEELCHAIR / ACCESS
+ IBLE TICKETS\nHow: Use Ticketmaster's Accessible Tickets filter on the sea
+ t map. Email the stadium with access questions.\nCompanion: Not stated by 
+ venue.\nContact venue/promoter directly? Only if none online\nWho: MetLife
+  Stadium ADA team\nEmail: adainfo@metlifestadium.com\nPhone: 201-559-1515\
+ ; TTY 866-410-5787\nAlso: Ticketmaster accessible line: (800) 877-7575\nSo
+ urce: https://www.nyctourism.com/articles/accessibility-at-new-york-city-p
+ ro-sports-venues\nNote: Contact details from NYC Tourism\, not the stadium
+ 's own site.
+URL:https://www.ticketmaster.com/event/00006579A4295FCA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270903@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:U2: Chicago\, Soldier Field
+LOCATION:Soldier Field\, Chicago\, IL\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  47 of 60 (Night 1 of 2)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: Sold out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ti
+ cketmaster\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Use Ticketmaster's Acc
+ essible Tickets filter. At the stadium\, tickets can be exchanged for whee
+ lchair seats at Guest Services inside Gate 0.\nCompanion: Not stated by ve
+ nue.\nContact venue/promoter directly? Only if none online\nWho: Soldier F
+ ield main office\nEmail: None published\nPhone: (312) 235-7000\nAlso: ASL 
+ and hearing help: ESaah@soldierfield.net\, 312-235-7233\nSource: https://w
+ ww.soldierfield.com/plan-your-visit/ada-accessibility\nNote: Official venu
+ e page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270904@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:U2: Chicago\, Soldier Field
+LOCATION:Soldier Field\, Chicago\, IL\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  48 of 60 (Night 2 of 2)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: General on-sale and packages\nTickets: https://www.ticketmaster.com/
+ event/04006579B8A25B00\nTicket seller: Ticketmaster\n\nWHEELCHAIR / ACCESS
+ IBLE TICKETS\nHow: Use Ticketmaster's Accessible Tickets filter. At the st
+ adium\, tickets can be exchanged for wheelchair seats at Guest Services in
+ side Gate 0.\nCompanion: Not stated by venue.\nContact venue/promoter dire
+ ctly? Only if none online\nWho: Soldier Field main office\nEmail: None pub
+ lished\nPhone: (312) 235-7000\nAlso: ASL and hearing help: ESaah@soldierfi
+ eld.net\, 312-235-7233\nSource: https://www.soldierfield.com/plan-your-vis
+ it/ada-accessibility\nNote: Official venue page.
+URL:https://www.ticketmaster.com/event/04006579B8A25B00
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270907@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:U2: Toronto\, Rogers Stadium
+LOCATION:Rogers Stadium\, Toronto\, ON\, Canada
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  49 of 60 (Night 1 of 3)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: Sold out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ti
+ cketmaster Canada\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Buy on Ticketma
+ ster.ca: Filters > "Show accessible seats". Accessible and companion seats
+  are in sections 102\, 107\, 119 and 124 WCR. Or buy by phone.\nCompanion:
+  Support person needs a ticket at standard price\; buy both together.\nCon
+ tact venue/promoter directly? No\nWho: Live Nation accessibility coordinat
+ or\nEmail: accessibilitycoordinator@livenation.com\nPhone: 1-855-682-6736\
+ nSource: https://www.rogers-stadium.com/accessibility\nNote: Official venu
+ e page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270909@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:U2: Toronto\, Rogers Stadium
+LOCATION:Rogers Stadium\, Toronto\, ON\, Canada
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  50 of 60 (Night 2 of 3)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: Sold out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ti
+ cketmaster Canada\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Buy on Ticketma
+ ster.ca: Filters > "Show accessible seats". Accessible and companion seats
+  are in sections 102\, 107\, 119 and 124 WCR. Or buy by phone.\nCompanion:
+  Support person needs a ticket at standard price\; buy both together.\nCon
+ tact venue/promoter directly? No\nWho: Live Nation accessibility coordinat
+ or\nEmail: accessibilitycoordinator@livenation.com\nPhone: 1-855-682-6736\
+ nSource: https://www.rogers-stadium.com/accessibility\nNote: Official venu
+ e page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270911@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:U2: Toronto\, Rogers Stadium
+LOCATION:Rogers Stadium\, Toronto\, ON\, Canada
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  51 of 60 (Night 3 of 3)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: General on-sale and packages\nTickets: https://www.ticketmaster.ca/e
+ vent/1000657DEE29B5A3\nTicket seller: Ticketmaster Canada\n\nWHEELCHAIR / 
+ ACCESSIBLE TICKETS\nHow: Buy on Ticketmaster.ca: Filters > "Show accessibl
+ e seats". Accessible and companion seats are in sections 102\, 107\, 119 a
+ nd 124 WCR. Or buy by phone.\nCompanion: Support person needs a ticket at 
+ standard price\; buy both together.\nContact venue/promoter directly? No\n
+ Who: Live Nation accessibility coordinator\nEmail: accessibilitycoordinato
+ r@livenation.com\nPhone: 1-855-682-6736\nSource: https://www.rogers-stadiu
+ m.com/accessibility\nNote: Official venue page.
+URL:https://www.ticketmaster.ca/event/1000657DEE29B5A3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270914@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:U2: Foxborough\, Gillette Stadium
+LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  52 of 60 (Night 1 of 2)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: Sold out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Ti
+ cketmaster\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Buy on Ticketmaster.co
+ m by turning on the Accessibility button in the filters.\nCompanion: One c
+ ompanion seat next to the wheelchair space\; up to two more next to it if 
+ available.\nContact venue/promoter directly? No\nWho: Gillette Stadium tic
+ ket office\nEmail: None published\nPhone: (800) 543-1776\nSource: https://
+ www.gillettestadium.com/accessible-services/\nNote: Official venue page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270917@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:U2: Foxborough\, Gillette Stadium
+LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  53 of 60 (Night 2 of 2)\nSupport: Stephen Wilson Jr.\nTicket status on U2
+ .com: General on-sale and packages\nTickets: https://www.ticketmaster.com/
+ event/0100657CF0F165AE\nTicket seller: Ticketmaster\n\nWHEELCHAIR / ACCESS
+ IBLE TICKETS\nHow: Buy on Ticketmaster.com by turning on the Accessibility
+  button in the filters.\nCompanion: One companion seat next to the wheelch
+ air space\; up to two more next to it if available.\nContact venue/promote
+ r directly? No\nWho: Gillette Stadium ticket office\nEmail: None published
+ \nPhone: (800) 543-1776\nSource: https://www.gillettestadium.com/accessibl
+ e-services/\nNote: Official venue page.
+URL:https://www.ticketmaster.com/event/0100657CF0F165AE
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20270927@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:U2: Arlington\, AT&T Stadium
+LOCATION:AT&T Stadium\, Arlington\, TX\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  54 of 60\nSupport: The War on Drugs\nTicket status on U2.com: General on-
+ sale and packages\nTickets: https://seatgeek.com/u2-tickets/arlington-texa
+ s-at-t-stadium-2027-09-27-7-30-pm/concert/18744739\nTicket seller: SeatGee
+ k\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Wheelchair and companion seats 
+ on all levels. The venue page doesn't say how to buy them\; try SeatGeek's
+  Accessible filter\, otherwise call the ticket office.\nCompanion: Compani
+ on seating available\; process not stated.\nContact venue/promoter directl
+ y? Likely: venue doesn't describe online purchase\nWho: AT&T Stadium ticke
+ t office / Guest Services\nEmail: guestcomments@dallascowboys.net\nPhone: 
+ (817) 892-5000 (ticket office\, Mon-Fri 9-5)\; (817) 892-4161\nSource: htt
+ ps://attstadium.com/stadium-info/accessibility/\nNote: Official venue page.
+URL:https://seatgeek.com/u2-tickets/arlington-texas-at-t-stadium-2027-09-27
+ -7-30-pm/concert/18744739
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20271001@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:U2: Inglewood\, SoFi Stadium
+LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  55 of 60 (Night 1 of 3)\nSupport: The War on Drugs\nTicket status on U2.c
+ om: Sold out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Tick
+ etmaster\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Buy on Ticketmaster.com 
+ using the "show accessible tickets" toggle in the filters.\nCompanion: One
+  companion seat right next to the wheelchair space\; more up to the event 
+ limit nearby.\nContact venue/promoter directly? No\nWho: SoFi Stadium Gues
+ t Services\nEmail: guestservices@hollywoodparkca.com\nPhone: 424-541-9100\
+ ; event-day text (424) 541-9222\nSource: https://www.sofistadium.com/guest
+ -services/accessibility\nNote: Official venue page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20271002@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:U2: Inglewood\, SoFi Stadium
+LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  56 of 60 (Night 2 of 3)\nSupport: The War on Drugs\nTicket status on U2.c
+ om: Sold out\nTickets: https://www.u2.com/pages/tours\nTicket seller: Tick
+ etmaster\n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Buy on Ticketmaster.com 
+ using the "show accessible tickets" toggle in the filters.\nCompanion: One
+  companion seat right next to the wheelchair space\; more up to the event 
+ limit nearby.\nContact venue/promoter directly? No\nWho: SoFi Stadium Gues
+ t Services\nEmail: guestservices@hollywoodparkca.com\nPhone: 424-541-9100\
+ ; event-day text (424) 541-9222\nSource: https://www.sofistadium.com/guest
+ -services/accessibility\nNote: Official venue page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20271005@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:U2: Inglewood\, SoFi Stadium
+LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  57 of 60 (Night 3 of 3)\nSupport: The War on Drugs\nTicket status on U2.c
+ om: General on-sale and packages\nTickets: https://www.ticketmaster.com/ev
+ ent/0A0065733A9DA83D\nTicket seller: Ticketmaster\n\nWHEELCHAIR / ACCESSIB
+ LE TICKETS\nHow: Buy on Ticketmaster.com using the "show accessible ticket
+ s" toggle in the filters.\nCompanion: One companion seat right next to the
+  wheelchair space\; more up to the event limit nearby.\nContact venue/prom
+ oter directly? No\nWho: SoFi Stadium Guest Services\nEmail: guestservices@
+ hollywoodparkca.com\nPhone: 424-541-9100\; event-day text (424) 541-9222\n
+ Source: https://www.sofistadium.com/guest-services/accessibility\nNote: Of
+ ficial venue page.
+URL:https://www.ticketmaster.com/event/0A0065733A9DA83D
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20271009@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:U2: Las Vegas\, Allegiant Stadium
+LOCATION:Allegiant Stadium\, Las Vegas\, NV\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  58 of 60\nSupport: The War on Drugs\nTicket status on U2.com: Sold out\nT
+ ickets: https://www.u2.com/pages/tours\nTicket seller: Ticketmaster\n\nWHE
+ ELCHAIR / ACCESSIBLE TICKETS\nHow: Accessible seats are sold on Ticketmast
+ er.com. On the day\, the box office may move you to an accessible seat if 
+ available.\nCompanion: Up to three companion seats in the same row next to
+  the accessible seat\, if available.\nContact venue/promoter directly? No\
+ nWho: Allegiant Stadium Guest Experience\nEmail: guestexperience@raiders.c
+ om\nPhone: 1-800-RAIDERS (general)\nSource: https://allegiantstadium.com/p
+ lan-your-visit/accessibility-and-guests-with-disabilities\nNote: Official 
+ venue page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20271015@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:U2: Santa Clara\, Levi's Stadium
+LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  59 of 60\nSupport: The War on Drugs\nTicket status on U2.com: Sold out\nT
+ ickets: https://www.u2.com/pages/tours\nTicket seller: Ticketmaster\n\nWHE
+ ELCHAIR / ACCESSIBLE TICKETS\nHow: Buy accessible seats on Ticketmaster.co
+ m\; ask the Visa Box Office with questions.\nCompanion: Companion seating 
+ offered in many locations\; ask the box office.\nContact venue/promoter di
+ rectly? No\nWho: Levi's Stadium Visa Box Office\nEmail: go49ers@49ers.com\
+ nPhone: (415) 464-9377 ext. 4\nAlso: Wheelchair assistance on the day: (40
+ 8) 579-4610\nSource: https://www.levisstadium.com/?p=6410\nNote: Official 
+ venue page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:u2-20271018@u2-tour-2027
+DTSTAMP:20261216T134809Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:U2: Vancouver\, BC Place
+LOCATION:BC Place\, Vancouver\, BC\, Canada
+DESCRIPTION:The Greatest Show On Earth World Tour\nNorth America leg\, show
+  60 of 60\nSupport: The War on Drugs\nTicket status on U2.com: Sold out\nT
+ ickets: https://www.u2.com/pages/tours\nTicket seller: Ticketmaster Canada
+ \n\nWHEELCHAIR / ACCESSIBLE TICKETS\nHow: Buy accessible platform seats on
+  Ticketmaster. For groups of more than two\, speak to a Ticketmaster agent
+  so they can seat you together.\nCompanion: One companion ticket per acces
+ sible platform ticket.\nContact venue/promoter directly? No (Ticketmaster 
+ agent for groups over two)\nWho: BC Place accessibility\nEmail: accessibil
+ ity@bcpavco.com\nPhone: 604-669-2300 (event day)\nAlso: Wheelchair suites:
+  stadium@bcpavco.com\nSource: https://bcplace.com/accessibility\nNote: Off
+ icial venue page.
+URL:https://www.u2.com/pages/tours
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
